@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+rdkit
+propka
+scipy
+numpy
+python-multipart

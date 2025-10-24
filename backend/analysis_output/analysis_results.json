@@ -1,0 +1,926 @@
+[
+  {
+    "id": "C01",
+    "name": "Variant 1",
+    "smiles": "CC(C)NC(=O)O",
+    "properties": {
+      "formula": "C4H9NO2",
+      "exact_mass": 103.063328528,
+      "mol_weight": 103.12099999999998,
+      "logp": 0.6623999999999999,
+      "h_donors": 2,
+      "h_acceptors": 1,
+      "rot_bonds": 1,
+      "heavy_atoms": 7,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 49.33
+    },
+    "stability": {
+      "temp_sensitivity": 0.045000000000000005,
+      "ph_sensitivity": 0.07,
+      "estimated_stability": 0.6985
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.85,
+          0.86,
+          0.84,
+          0.85,
+          0.83
+        ],
+        [
+          0.82,
+          0.83,
+          0.85,
+          0.84,
+          0.82
+        ],
+        [
+          0.82,
+          0.85,
+          0.83,
+          0.83,
+          0.82
+        ],
+        [
+          0.82,
+          0.83,
+          0.83,
+          0.81,
+          0.82
+        ],
+        [
+          0.79,
+          0.8,
+          0.83,
+          0.82,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "name": "Variant 2",
+    "smiles": "CCOCCN",
+    "properties": {
+      "formula": "C4H11NO",
+      "exact_mass": 89.084063972,
+      "mol_weight": 89.13800000000002,
+      "logp": -0.01839999999999986,
+      "h_donors": 1,
+      "h_acceptors": 2,
+      "rot_bonds": 3,
+      "heavy_atoms": 6,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 35.25
+    },
+    "stability": {
+      "temp_sensitivity": 0.09,
+      "ph_sensitivity": 0.035,
+      "estimated_stability": 0.6729999999999999
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.83,
+          0.82,
+          0.85,
+          0.84,
+          0.83
+        ],
+        [
+          0.81,
+          0.82,
+          0.82,
+          0.84,
+          0.83
+        ],
+        [
+          0.82,
+          0.81,
+          0.81,
+          0.82,
+          0.81
+        ],
+        [
+          0.8,
+          0.8,
+          0.83,
+          0.8,
+          0.8
+        ],
+        [
+          0.8,
+          0.79,
+          0.79,
+          0.81,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C03",
+    "name": "Variant 3",
+    "smiles": "CC(N)C(=O)O",
+    "properties": {
+      "formula": "C3H7NO2",
+      "exact_mass": 89.047678464,
+      "mol_weight": 89.09399999999998,
+      "logp": -0.5817999999999999,
+      "h_donors": 2,
+      "h_acceptors": 2,
+      "rot_bonds": 1,
+      "heavy_atoms": 6,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 63.32000000000001
+    },
+    "stability": {
+      "temp_sensitivity": 0.04,
+      "ph_sensitivity": 0.055,
+      "estimated_stability": 0.724
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.84,
+          0.86,
+          0.88,
+          0.85,
+          0.86
+        ],
+        [
+          0.84,
+          0.86,
+          0.86,
+          0.86,
+          0.85
+        ],
+        [
+          0.83,
+          0.83,
+          0.86,
+          0.84,
+          0.84
+        ],
+        [
+          0.84,
+          0.83,
+          0.84,
+          0.85,
+          0.83
+        ],
+        [
+          0.82,
+          0.84,
+          0.83,
+          0.81,
+          0.81
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C04",
+    "name": "Variant 4",
+    "smiles": "COC1=CC=CC=C1O",
+    "properties": {
+      "formula": "C7H8O2",
+      "exact_mass": 124.052429496,
+      "mol_weight": 124.13899999999997,
+      "logp": 1.4008,
+      "h_donors": 1,
+      "h_acceptors": 2,
+      "rot_bonds": 1,
+      "heavy_atoms": 9,
+      "ring_count": 1,
+      "aromatic_rings": 1,
+      "formal_charge": 0,
+      "tpsa": 29.46
+    },
+    "stability": {
+      "temp_sensitivity": 0.020000000000000004,
+      "ph_sensitivity": 0.02,
+      "estimated_stability": 0.846
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.91,
+          0.9,
+          0.9,
+          0.91,
+          0.9
+        ],
+        [
+          0.9,
+          0.91,
+          0.9,
+          0.91,
+          0.89
+        ],
+        [
+          0.88,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        [
+          0.9,
+          0.9,
+          0.9,
+          0.92,
+          0.89
+        ],
+        [
+          0.91,
+          0.9,
+          0.9,
+          0.89,
+          0.89
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C05",
+    "name": "Variant 5",
+    "smiles": "O=C(NC)C(O)C",
+    "properties": {
+      "formula": "C4H9NO2",
+      "exact_mass": 103.063328528,
+      "mol_weight": 103.12099999999998,
+      "logp": -0.8868000000000003,
+      "h_donors": 2,
+      "h_acceptors": 2,
+      "rot_bonds": 1,
+      "heavy_atoms": 7,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 49.33
+    },
+    "stability": {
+      "temp_sensitivity": 0.04,
+      "ph_sensitivity": 0.05,
+      "estimated_stability": 0.73
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.85,
+          0.85,
+          0.87,
+          0.86,
+          0.85
+        ],
+        [
+          0.85,
+          0.86,
+          0.86,
+          0.85,
+          0.84
+        ],
+        [
+          0.84,
+          0.85,
+          0.85,
+          0.86,
+          0.84
+        ],
+        [
+          0.82,
+          0.83,
+          0.86,
+          0.84,
+          0.84
+        ],
+        [
+          0.84,
+          0.83,
+          0.84,
+          0.85,
+          0.83
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C06",
+    "name": "Variant 6",
+    "smiles": "CC(C)NCCO",
+    "properties": {
+      "formula": "C5H13NO",
+      "exact_mass": 103.099714036,
+      "mol_weight": 103.16499999999999,
+      "logp": -0.023299999999999987,
+      "h_donors": 2,
+      "h_acceptors": 2,
+      "rot_bonds": 3,
+      "heavy_atoms": 7,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 32.26
+    },
+    "stability": {
+      "temp_sensitivity": 0.08,
+      "ph_sensitivity": 0.05,
+      "estimated_stability": 0.6699999999999999
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.84,
+          0.84,
+          0.83,
+          0.82,
+          0.84
+        ],
+        [
+          0.83,
+          0.82,
+          0.82,
+          0.84,
+          0.81
+        ],
+        [
+          0.8,
+          0.82,
+          0.83,
+          0.81,
+          0.8
+        ],
+        [
+          0.79,
+          0.8,
+          0.82,
+          0.81,
+          0.81
+        ],
+        [
+          0.79,
+          0.8,
+          0.81,
+          0.8,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C07",
+    "name": "Variant 7",
+    "smiles": "CN(C)C(=O)O",
+    "properties": {
+      "formula": "C3H7NO2",
+      "exact_mass": 89.047678464,
+      "mol_weight": 89.09399999999998,
+      "logp": 0.22600000000000003,
+      "h_donors": 1,
+      "h_acceptors": 1,
+      "rot_bonds": 0,
+      "heavy_atoms": 6,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 40.540000000000006
+    },
+    "stability": {
+      "temp_sensitivity": 0.035,
+      "ph_sensitivity": 0.08,
+      "estimated_stability": 0.7015
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.83,
+          0.84,
+          0.86,
+          0.84,
+          0.83
+        ],
+        [
+          0.85,
+          0.84,
+          0.85,
+          0.85,
+          0.83
+        ],
+        [
+          0.8,
+          0.83,
+          0.84,
+          0.84,
+          0.83
+        ],
+        [
+          0.83,
+          0.84,
+          0.83,
+          0.84,
+          0.8
+        ],
+        [
+          0.83,
+          0.84,
+          0.85,
+          0.83,
+          0.82
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C08",
+    "name": "Variant 8",
+    "smiles": "CCC(N)C(O)O",
+    "properties": {
+      "formula": "C4H11NO2",
+      "exact_mass": 105.078978592,
+      "mol_weight": 105.13699999999997,
+      "logp": -0.9656,
+      "h_donors": 3,
+      "h_acceptors": 3,
+      "rot_bonds": 2,
+      "heavy_atoms": 7,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 66.48
+    },
+    "stability": {
+      "temp_sensitivity": 0.045,
+      "ph_sensitivity": 0.035,
+      "estimated_stability": 0.7404999999999999
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.86,
+          0.86,
+          0.87,
+          0.86,
+          0.84
+        ],
+        [
+          0.86,
+          0.86,
+          0.87,
+          0.86,
+          0.85
+        ],
+        [
+          0.84,
+          0.85,
+          0.85,
+          0.83,
+          0.84
+        ],
+        [
+          0.84,
+          0.85,
+          0.85,
+          0.86,
+          0.85
+        ],
+        [
+          0.83,
+          0.83,
+          0.83,
+          0.84,
+          0.84
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C09",
+    "name": "Variant 9",
+    "smiles": "COC(C)NCCO",
+    "properties": {
+      "formula": "C5H13NO2",
+      "exact_mass": 119.094628656,
+      "mol_weight": 119.164,
+      "logp": -0.43929999999999997,
+      "h_donors": 2,
+      "h_acceptors": 3,
+      "rot_bonds": 4,
+      "heavy_atoms": 8,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 41.489999999999995
+    },
+    "stability": {
+      "temp_sensitivity": 0.09,
+      "ph_sensitivity": 0.05,
+      "estimated_stability": 0.655
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.82,
+          0.83,
+          0.84,
+          0.85,
+          0.82
+        ],
+        [
+          0.81,
+          0.83,
+          0.83,
+          0.83,
+          0.83
+        ],
+        [
+          0.79,
+          0.8,
+          0.84,
+          0.81,
+          0.78
+        ],
+        [
+          0.79,
+          0.81,
+          0.81,
+          0.81,
+          0.79
+        ],
+        [
+          0.78,
+          0.79,
+          0.79,
+          0.78,
+          0.77
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C10",
+    "name": "Variant 10",
+    "smiles": "CCN(CC)C(=O)O",
+    "properties": {
+      "formula": "C5H11NO2",
+      "exact_mass": 117.078978592,
+      "mol_weight": 117.14799999999998,
+      "logp": 1.0062,
+      "h_donors": 1,
+      "h_acceptors": 1,
+      "rot_bonds": 2,
+      "heavy_atoms": 8,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 40.540000000000006
+    },
+    "stability": {
+      "temp_sensitivity": 0.075,
+      "ph_sensitivity": 0.08,
+      "estimated_stability": 0.6415000000000001
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.82,
+          0.82,
+          0.84,
+          0.82,
+          0.8
+        ],
+        [
+          0.79,
+          0.79,
+          0.81,
+          0.81,
+          0.81
+        ],
+        [
+          0.8,
+          0.8,
+          0.8,
+          0.81,
+          0.77
+        ],
+        [
+          0.78,
+          0.78,
+          0.81,
+          0.8,
+          0.78
+        ],
+        [
+          0.77,
+          0.79,
+          0.81,
+          0.78,
+          0.79
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C11",
+    "name": "Variant 11",
+    "smiles": "CCOC(=O)NCC",
+    "properties": {
+      "formula": "C5H11NO2",
+      "exact_mass": 117.078978592,
+      "mol_weight": 117.148,
+      "logp": 0.7524,
+      "h_donors": 1,
+      "h_acceptors": 2,
+      "rot_bonds": 2,
+      "heavy_atoms": 8,
+      "ring_count": 0,
+      "aromatic_rings": 0,
+      "formal_charge": 0,
+      "tpsa": 38.33
+    },
+    "stability": {
+      "temp_sensitivity": 0.07,
+      "ph_sensitivity": 0.05,
+      "estimated_stability": 0.685
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.83,
+          0.82,
+          0.86,
+          0.84,
+          0.83
+        ],
+        [
+          0.83,
+          0.83,
+          0.84,
+          0.84,
+          0.83
+        ],
+        [
+          0.82,
+          0.82,
+          0.83,
+          0.83,
+          0.82
+        ],
+        [
+          0.81,
+          0.82,
+          0.81,
+          0.82,
+          0.82
+        ],
+        [
+          0.79,
+          0.81,
+          0.8,
+          0.82,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C12",
+    "name": "Variant 12",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "properties": {
+      "formula": "C9H8O4",
+      "exact_mass": 180.042258736,
+      "mol_weight": 180.15899999999996,
+      "logp": 1.3101,
+      "h_donors": 1,
+      "h_acceptors": 3,
+      "rot_bonds": 2,
+      "heavy_atoms": 13,
+      "ring_count": 1,
+      "aromatic_rings": 1,
+      "formal_charge": 0,
+      "tpsa": 63.60000000000001
+    },
+    "stability": {
+      "temp_sensitivity": 0.035,
+      "ph_sensitivity": 0.04,
+      "estimated_stability": 0.7995
+    },
+    "heatmap": {
+      "temps": [
+        25,
+        30,
+        37,
+        40,
+        45
+      ],
+      "phs": [
+        6.8,
+        7.0,
+        7.4,
+        7.8,
+        8.2
+      ],
+      "values": [
+        [
+          0.88,
+          0.88,
+          0.9,
+          0.9,
+          0.88
+        ],
+        [
+          0.87,
+          0.91,
+          0.89,
+          0.89,
+          0.88
+        ],
+        [
+          0.88,
+          0.88,
+          0.86,
+          0.88,
+          0.86
+        ],
+        [
+          0.89,
+          0.88,
+          0.89,
+          0.89,
+          0.89
+        ],
+        [
+          0.87,
+          0.88,
+          0.88,
+          0.89,
+          0.87
+        ]
+      ]
+    }
+  }
+]

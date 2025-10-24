@@ -1,0 +1,9 @@
+deploy:
+  stage: deploy
+  tags:
+    - straivedemo11
+  image: instrumentisto/rsync-ssh
+  script:
+    - chmod og= $ID_RSA
+    - rsync -avz -e "ssh -i $ID_RSA -o StrictHostKeyChecking=no" --no-perms --no-times ./ $SERVER_USER@$SERVER_IP:/data/html/omnilab-ai
+

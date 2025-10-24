@@ -1,0 +1,11 @@
+{
+  "name": "omnilab-ai-main",
+  "version": "1.0.0",
+  "description": "Sci‑fi styled demo that ranks reagent candidates by robustness across pH × temperature, visualises stability heatmaps and 3D binding playback, and explains the top picks per scenario. Ships with three precomputed flows:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
